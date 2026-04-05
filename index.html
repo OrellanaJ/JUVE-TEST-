@@ -1,25 +1,147 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PRACRICA FLEXBOX JUVENAL</title>
-    <link rel="stylesheet" href="index.css">
-</head>
-<body>
-    <header>
-        
-    <div class="contenedor-logo">
-        <span class="texto-logo">LOGO</span>
-    </div>
-<nav class="menu">
-    <ul>
-        <li><a href="#">Inicio</a></li>
-        <li><a href="#">Servicios</a></li>
-        <li><a href="#">Portafolio</a></li>
-        <li><a href="#">Contacto</a></li>
-    </ul>
-</nav>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto de Maquetación</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <!-- ==================== ENCABEZADO ==================== -->
+    <header class="encabezado">
+      <div class="contenedor-logo">
+        <span class="logo-texto">LOGO</span>
+      </div>
+      <nav class="menu-navegacion">
+        <span class="item-menu">inicio </span>
+        <span class="item-menu">contacto </span>
+        <span class="item-menu">portafolio </span>
+        <span class="item-menu">servicios </span>
+      </nav>
     </header>
-</body>
+
+    <!-- ==================== SECCIÓN HEADLINES ==================== -->
+    <section class="seccion-headlines">
+      <div class="caja-headline">
+        <h2>imagen 1</h2>
+        <span class="subtitulo"
+          >Contenedor (padre) → donde activas Flexbox</span
+        >
+      </div>
+      <div class="caja-headline">
+        <h2>imagen 2</h2>
+        <span class="subtitulo"
+          >Ítems (hijos) → los elementos dentro del contenedor</span
+        >
+      </div>
+    </section>
+
+    <!-- ==================== SECCIÓN HERO ==================== -->
+    <section class="seccion-hero">
+      <div class="contenido-hero">
+        <span class="headline-pequeno">SERVICIO</span>
+        <h1 class="headline-principal">BANNER</h1>
+        <div class="grupo-botones">
+          <button class="boton">BOTÓN 1</button>
+          <button class="boton">BOTÓN 2</button>
+          <button class="boton">BOTÓN 3</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECCIÓN TARJETAS ==================== -->
+    <section class="seccion-tarjetas">
+      <!-- Tarjeta 1 -->
+      <article class="tarjeta">
+        <div class="imagen-placeholder"></div>
+        <h3>SECTION 1</h3>
+        <p>Flexbox (Flexible Box Layout)</p>
+        <button class="boton">BOTÓN 1</button>
+      </article>
+
+      <!-- Tarjeta 2 -->
+      <article class="tarjeta">
+        <div class="imagen-placeholder"></div>
+        <h3>SECTION 1</h3>
+        <p>es un sistema de diseño en CSS que sirve para</p>
+        <button class="boton">BOTÓN 1</button>
+      </article>
+
+      <!-- Tarjeta 3 -->
+      <article class="tarjeta">
+        <div class="imagen-placeholder"></div>
+        <h3>SECTION 1</h3>
+        <p>
+          ordenar y alinear elementos dentro de un contenedor de forma flexible.
+        </p>
+        <button class="boton">BOTÓN 1</button>
+      </article>
+    </section>
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <footer class="pie-pagina">
+      <div class="seccion-superior-pie">
+        <h3>HEADLINE 3</h3>
+        <div class="barra-progreso">
+          <span class="progreso"></span>
+        </div>
+        <button class="boton">BOTÓN 1</button>
+        <span class="logo-pie">LOGO</span>
+      </div>
+
+      <div class="seccion-inferior-pie">
+        <!-- Columna 1 -->
+        <div class="columna-pie">
+          <h4>DIRECCIONES</h4>
+          <ul>
+            <li><span>CBBA</span></li>
+            <li><span>SANTA CRUZ</span></li>
+            <li><span>ORURO</span></li>
+            <li><span>LA PAZ</span></li>
+          </ul>
+        </div>
+
+        <!-- Columna 2 -->
+        <div class="columna-pie">
+          <h4>MENU</h4>
+          <ul>
+            <li><span>INICIO</span></li>
+            <li><span>CONTACTO</span></li>
+            <li><span>PORTAFOLIO</span></li>
+            <li><span>SERVICIOS</span></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3 -->
+        <div class="columna-pie">
+          <h4>SERVICIOS</h4>
+          <ul>
+            <li><span>EJEMPLO 1</span></li>
+            <li><span>EJEMPLO 2</span></li>
+            <li><span>EJEMPLO 3</span></li>
+            <li><span>EJEMPLO 4</span></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4 - Redes Sociales -->
+        <div class="columna-pie redes-sociales">
+          <h4>REDES SOCIALES</h4>
+          <div class="lista-redes">
+            <div class="red-social">
+              <span class="icono-red"></span>
+              <span>Facebook</span>
+            </div>
+            <div class="red-social">
+              <span class="icono-red"></span>
+              <span>Instagram</span>
+            </div>
+            <div class="red-social">
+              <span class="icono-red"></span>
+              <span>Whatsapp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
